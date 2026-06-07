@@ -1,0 +1,11 @@
+{
+  "name": "teamchat-bots",
+  "version": "1.0.0",
+  "description": "AI bot webhook server for DeseOS Campfire (Dora, Houston, Soulomon)",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
